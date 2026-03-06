@@ -1,0 +1,64 @@
+# Site profile: Notion
+# Login flow: email → password or email code
+
+name: notion
+description: Notion (email + password login)
+
+urls:
+  login: https://www.notion.so/login
+  app: https://www.notion.so
+  dashboard: https://www.notion.so/
+
+cookie_domains:
+  - notion.so
+  - .notion.so
+  - www.notion.so
+
+credentials:
+  op_item: "Notion"
+  op_vault: "Private"
+  op_account: "my.1password.com"
+  username_field: "username"
+  password_field: "password"
+
+flow:
+  - id: email
+    type: email
+    description: "Enter email on Notion login page"
+    detect:
+      url_contains: ["/login"]
+      selectors: ['input[type="email"]', 'input[placeholder*="email"]']
+    input_selector: 'input[type="email"], input[placeholder*="email"]'
+    submit_selector: 'div[role="button"]:has-text("Continue"), button[type="submit"]'
+    next_hint: "Enter your password next."
+
+  - id: password
+    type: password
+    description: "Enter password"
+    detect:
+      url_contains: ["/login"]
+      selectors: ['input[type="password"]']
+      page_text_contains: ["Password", "Enter your password"]
+    input_selector: 'input[type="password"]'
+    submit_selector: 'div[role="button"]:has-text("Continue"), button[type="submit"]'
+    next_hint: "Check for MFA or dashboard redirect."
+
+  - id: code
+    type: code
+    description: "Enter login code from email"
+    detect:
+      url_contains: ["/login"]
+      page_text_contains: ["Enter code", "Paste login code", "login code"]
+      selectors: ['input[type="text"]', 'input[type="number"]']
+    input_selector: 'input[type="text"], input[type="number"]'
+    submit_selector: 'div[role="button"]:has-text("Continue"), button[type="submit"]'
+    next_hint: "Waiting for authentication to complete."
+
+validation:
+  navigate_to: "{urls.dashboard}"
+  success_url_contains:
+    - notion.so/
+  success_url_excludes:
+    - /login
+  failure_url_contains:
+    - /login

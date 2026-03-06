@@ -1,0 +1,8 @@
+2026-02-26 14:00:34 [INFO] === auth.py notion start  ===
+2026-02-26 14:00:34 [INFO] CMD start: site=notion
+2026-02-26 14:00:35 [INFO] Navigating to https://www.notion.so/login
+2026-02-26 14:00:50 [INFO] Loaded: title=Notion - Log in, url=https://www.notion.so/login
+2026-02-26 14:00:50 [INFO] Detected step: email — Enter email on Notion login page
+2026-02-26 14:01:12 [INFO] After submit URL: https://www.notion.so/login
+2026-02-26 14:01:12 [INFO] State saved: cookies=40, screenshot=/Users/williamkuang/code/personal/session/notion/screenshots/20260226_140112_start.png, url=https://www.notion.so/login
+2026-02-26 14:01:12 [INFO] Next step detected: password — Enter password

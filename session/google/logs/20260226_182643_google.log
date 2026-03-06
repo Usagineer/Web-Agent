@@ -1,0 +1,4 @@
+2026-02-26 18:26:43 [INFO] === auth.py google explore https://mail.google.com/mail/u/0/#inbox ===
+2026-02-26 18:26:43 [INFO] CMD explore: site=google, url=https://mail.google.com/mail/u/0/#inbox
+2026-02-26 18:27:02 [INFO] Explore final URL: https://mail.google.com/mail/u/0/#inbox
+2026-02-26 18:27:03 [INFO] State saved: cookies=57, screenshot=/Users/williamkuang/code/personal/session/google/screenshots/20260226_182703_explore.png, url=https://mail.google.com/mail/u/0/#inbox

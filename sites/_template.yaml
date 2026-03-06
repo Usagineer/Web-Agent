@@ -1,0 +1,83 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# Site Profile Template (1Password edition)
+# ─────────────────────────────────────────────────────────────────────────────
+# Copy this file to create a new site profile:
+#   cp sites/_template.yaml sites/mysite.yaml
+#
+# Then run:
+#   python3 auth.py mysite start
+#
+# Credentials are pulled from 1Password via the `op` CLI.
+# Make sure you're signed in: `op signin` or have biometric unlock enabled.
+# ─────────────────────────────────────────────────────────────────────────────
+
+name: mysite
+description: "My Website Login"
+
+# ── URLs ─────────────────────────────────────────────────────────────────────
+urls:
+  login: https://example.com/login       # Where the login form lives
+  app: https://example.com               # Base app URL
+  api: https://api.example.com           # API base (for cookie scoping / api command)
+  dashboard: https://example.com/home    # URL to validate a successful login
+
+# ── Cookie domains to include in API cookie header ──────────────────────────
+cookie_domains:
+  - api.example.com
+  - .api.example.com
+  - .example.com
+
+# ── Credentials (1Password) ─────────────────────────────────────────────────
+# op_item: The name or ID of the 1Password item containing your login.
+#          Find it with: op item list | grep "example"
+# op_vault: (optional) Restrict lookup to a specific vault.
+# username_field: The 1Password field label for the username/email (default: "username").
+# password_field: The 1Password field label for the password (default: "password").
+credentials:
+  op_item: "Example Login"        # 1Password item name or ID
+  # op_vault: "Personal"          # Uncomment to restrict to a vault
+  username_field: "username"       # 1Password field label for username/email
+  password_field: "password"       # 1Password field label for password
+
+# ── Login Flow ───────────────────────────────────────────────────────────────
+# Step types: email, email_password, password, code, click, select, wait, input
+# Detection uses url_contains, selectors, and page_text_contains.
+
+flow:
+  - id: email
+    type: email
+    description: "Enter email/username"
+    detect:
+      url_contains: ["/login", "/signin"]
+      selectors: ['input[type="email"]', 'input[name="username"]']
+    input_selector: 'input[type="email"], input[name="username"]'
+    submit_selector: 'button[type="submit"]'
+    next_hint: "Enter your password or check for a verification code."
+
+  - id: password
+    type: password
+    description: "Enter password"
+    detect:
+      url_contains: ["/login", "/signin"]
+      selectors: ['input[type="password"]']
+    input_selector: 'input[type="password"]'
+    submit_selector: 'button[type="submit"]'
+    next_hint: "Check for MFA prompt or dashboard redirect."
+
+  - id: mfa_code
+    type: code
+    description: "Enter MFA verification code"
+    detect:
+      url_contains: ["/verify", "/mfa", "/challenge"]
+      selectors: ['input[maxlength="1"]', 'input[type="tel"]']
+    code_inputs: 'input[maxlength="1"]'
+    input_selector: 'input[type="tel"], input[name="code"]'
+    submit_selector: 'button:has-text("Verify"), button[type="submit"]'
+    next_hint: "Waiting for authentication to complete."
+
+# ── Session Validation ───────────────────────────────────────────────────────
+validation:
+  navigate_to: "{urls.dashboard}"
+  success_url_contains: ["/home", "/dashboard"]
+  failure_url_contains: ["/login", "/signin"]
+  failure_url_excludes: ["/verify", "/mfa"]

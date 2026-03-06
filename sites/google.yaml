@@ -1,0 +1,96 @@
+# Site profile: Google (personal gmail)
+# Login flow: email → password → possible MFA
+
+name: google
+description: Google Account (usagineer@gmail.com)
+
+urls:
+  login: https://accounts.google.com/signin
+  app: https://myaccount.google.com
+  dashboard: https://myaccount.google.com/
+
+cookie_domains:
+  - .google.com
+  - accounts.google.com
+  - myaccount.google.com
+  - mail.google.com
+
+credentials:
+  op_item: "Google Usagineer"
+  op_vault: "Private"
+  op_account: "my.1password.com"
+  username_field: "username"
+  password_field: "password"
+
+flow:
+  - id: email
+    type: email
+    description: "Enter email on Google sign-in"
+    detect:
+      url_contains: ["/signin", "/identifier", "/ServiceLogin"]
+      selectors: ['input[type="email"]', 'input[name="identifier"]']
+    input_selector: 'input[type="email"], input[name="identifier"]'
+    submit_selector: 'button:has-text("Next"), div[id="identifierNext"] button'
+    next_hint: "Enter your password next."
+
+  - id: passkey_challenge
+    type: click
+    description: "Skip passkey challenge — click Try another way"
+    detect:
+      url_contains: ["/challenge/pk"]
+      page_text_contains: ["passkey", "Verifying it"]
+    click_text: "Try another way"
+    next_hint: "Select password method."
+
+  - id: choose_password
+    type: click
+    description: "Select password option from challenge list"
+    detect:
+      url_contains: ["/challenge/selection"]
+      page_text_contains: ["how you want to sign in", "another way to sign in"]
+    click_text: "Enter your password"
+    next_hint: "Enter your password."
+
+  - id: password
+    type: password
+    description: "Enter password on Google sign-in"
+    detect:
+      url_contains: ["/signin", "/challenge/pwd", "/challenge"]
+      selectors: ['input[type="password"]', 'input[name="Passwd"]']
+      page_text_contains: ["Enter your password"]
+    input_selector: 'input[type="password"], input[name="Passwd"]'
+    submit_selector: 'button:has-text("Next"), div[id="passwordNext"] button'
+    next_hint: "Check for MFA prompt or account page."
+
+  - id: mfa_totp
+    type: code
+    description: "Enter 2-step verification code"
+    detect:
+      url_contains: ["/challenge", "/signin/v2"]
+      page_text_contains: ["2-Step Verification", "verification code", "Enter the code"]
+      selectors: ['input[type="tel"]', 'input[name="totpPin"]']
+    input_selector: 'input[type="tel"], input[name="totpPin"]'
+    submit_selector: 'button:has-text("Next"), div[id="totpNext"] button'
+    next_hint: "Waiting for authentication to complete."
+
+  - id: mfa_prompt
+    type: wait
+    description: "Waiting for Google prompt approval"
+    detect:
+      url_contains: ["/challenge"]
+      page_text_contains: ["Check your phone", "tap Yes"]
+    wait_for_redirect: true
+    wait_timeout: 60
+    next_hint: "Approve the prompt on your phone."
+
+validation:
+  navigate_to: "{urls.dashboard}"
+  success_url_contains:
+    - myaccount.google.com
+    - mail.google.com
+  success_url_excludes:
+    - /signin
+    - /ServiceLogin
+  failure_url_contains:
+    - /signin
+    - /ServiceLogin

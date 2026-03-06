@@ -1,0 +1,4 @@
+2026-02-26 18:26:30 [INFO] === auth.py google validate  ===
+2026-02-26 18:26:30 [INFO] CMD validate: site=google
+2026-02-26 18:26:35 [INFO] Session valid: https://myaccount.google.com/
+2026-02-26 18:26:36 [INFO] State saved: cookies=37, screenshot=/Users/williamkuang/code/personal/session/google/screenshots/20260226_182636_validate.png, url=https://myaccount.google.com/

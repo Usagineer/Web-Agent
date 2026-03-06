@@ -1,0 +1,4 @@
+2026-02-26 13:57:40 [INFO] === auth.py notion password *** ===
+2026-02-26 13:57:40 [INFO] CMD password: site=notion
+2026-02-26 13:58:26 [INFO] After password URL: https://www.notion.so/login
+2026-02-26 13:58:27 [INFO] State saved: cookies=40, screenshot=/Users/williamkuang/code/personal/session/notion/screenshots/20260226_135827_password.png, url=https://www.notion.so/login

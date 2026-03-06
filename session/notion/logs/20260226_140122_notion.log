@@ -1,0 +1,3 @@
+2026-02-26 14:01:22 [INFO] === auth.py notion password *** ===
+2026-02-26 14:01:22 [INFO] CMD password: site=notion
+2026-02-26 14:01:37 [ERROR] No password found in 1Password

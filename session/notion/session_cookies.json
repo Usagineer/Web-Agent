@@ -1,0 +1,542 @@
+[
+  {
+    "name": "file_token",
+    "value": "v02%3Afile_token%3A9xYGc1z1H0x6zfRxWaMtJ3yQpX8-Y_JT8Ebjl080_hZWKs92CTC2UPyiN8eTBrpvNWp9OSLI15-vG4U9_WCBOAQ_qwNtEI1P7LzKYdBWFTFHEoGMdupGCxcxX7UixGHs-yvuyBdQ4HtvJOitj5QTQifhnTj8",
+    "domain": ".notion.so",
+    "path": "/f",
+    "expires": 1803672240.951273,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "notion_browser_id",
+    "value": "09c42305-4574-4268-a2f1-7b88226e55f2",
+    "domain": ".www.notion.so",
+    "path": "/",
+    "expires": 1803672201,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "device_id",
+    "value": "313d872b-594c-810e-9ef5-003be03f4e7c",
+    "domain": ".www.notion.so",
+    "path": "/",
+    "expires": 1803672201.440836,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "notion_check_cookie_consent",
+    "value": "false",
+    "domain": ".www.notion.so",
+    "path": "/",
+    "expires": 1772222601.440854,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "onetap_nonce",
+    "value": "e7b6e6c0-a546-446f-86dc-3cfb406aae15",
+    "domain": "www.notion.so",
+    "path": "/",
+    "expires": 1772139802.075897,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Strict"
+  },
+  {
+    "name": "signals-sdk-user-id",
+    "value": "f2cbbfea-e5c0-47e5-bec9-63f6d0ff4687",
+    "domain": ".notion.so",
+    "path": "/",
+    "expires": 1803672202,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "signals-sdk-session-id",
+    "value": "8f218527-1bd3-47ba-82c1-289ce8b97d21",
+    "domain": ".notion.so",
+    "path": "/",
+    "expires": 1772138002,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "__cf_bm",
+    "value": "SRQIDYmei8MFYlc8dCgcwp5IUwtGRp0BmNL09YBUsy8-1772136202-1.0.1.1-nO6aZrmKFZiTtggvkgBd2c2V5WRbH2bFLr0r_qe4Hu4CmZ7D9w2MHO1_aS2mgO1Qo3k.3eqMoe4tPaOY_YmBhujmWkE1syh0E9ttwXSx1Y0",
+    "domain": ".identity.notion.so",
+    "path": "/",
+    "expires": 1772138002.299134,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "g_state",
+    "value": "{\"i_l\":0,\"i_ll\":1772136202351,\"i_b\":\"qFTwZrebhghHf2jxhwDGkpHbocH9M73CxoN5XpfXEEs\",\"i_e\":{\"enable_itp_optimization\":0}}",
+    "domain": "www.notion.so",
+    "path": "/",
+    "expires": 1787688202,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_gcl_au",
+    "value": "1.1.1753770158.1772136202",
+    "domain": ".notion.so",
+    "path": "/",
+    "expires": 1779912202,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_ga",
+    "value": "GA1.1.505422293.1772136203",
+    "domain": ".notion.so",
+    "path": "/",
+    "expires": 1806696202.650195,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "Metadata_visitor_id",
+    "value": "mm3w51994ofo9rnnkuu",
+    "domain": "aif.notion.so",
+    "path": "/",
+    "expires": 1803672202,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "Metadata_session_id",
+    "value": "mm3w5199cqi0s95na1p",
+    "domain": "aif.notion.so",
+    "path": "/",
+    "expires": 1772138002,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_fwb",
+    "value": "442ph768h07HyzhemdOlFd.1772136202654",
+    "domain": ".aif.notion.so",
+    "path": "/",
+    "expires": 1806696202.654564,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "wcs_bt",
+    "value": "s_eb6500566ab:1772136202",
+    "domain": "aif.notion.so",
+    "path": "/",
+    "expires": 1806696202.655871,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "__ps_r",
+    "value": "_",
+    "domain": ".notion.so",
+    "path": "/",
+    "expires": 1803672202,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "__ps_sr",
+    "value": "_",
+    "domain": ".notion.so",
+    "path": "/",
+    "expires": 1772138002,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "__ps_lu",
+    "value": "https://aif.notion.so/aif-production.html",
+    "domain": ".notion.so",
+    "path": "/",
+    "expires": 1803672202,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "__ps_slu",
+    "value": "https://aif.notion.so/aif-production.html",
+    "domain": ".notion.so",
+    "path": "/",
+    "expires": 1772138002,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "__ps_did",
+    "value": "pscrb_e86e60d6-044b-416c-b9d1-bd955b95dfae",
+    "domain": ".notion.so",
+    "path": "/",
+    "expires": 1803672202,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "__ps_fva",
+    "value": "1772136202657",
+    "domain": ".notion.so",
+    "path": "/",
+    "expires": 1803672202,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "muc_ads",
+    "value": "c45a4aa1-567e-4ab7-aec5-cd4684622a6c",
+    "domain": ".t.co",
+    "path": "/",
+    "expires": 1806696202.751319,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "guest_id_marketing",
+    "value": "v1%3A177213620271911439",
+    "domain": ".twitter.com",
+    "path": "/",
+    "expires": 1806696202.819293,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "guest_id_ads",
+    "value": "v1%3A177213620271911439",
+    "domain": ".twitter.com",
+    "path": "/",
+    "expires": 1806696202.819313,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "personalization_id",
+    "value": "\"v1_gygkDQzflX8VtTPr/9Aw5w==\"",
+    "domain": ".twitter.com",
+    "path": "/",
+    "expires": 1806696202.819319,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "guest_id",
+    "value": "v1%3A177213620271911439",
+    "domain": ".twitter.com",
+    "path": "/",
+    "expires": 1806696202.819326,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "li_sugr",
+    "value": "a0beab03-93ff-485d-aad9-2f12043dc226",
+    "domain": ".linkedin.com",
+    "path": "/",
+    "expires": 1779912203.381592,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "bcookie",
+    "value": "\"v=2&bfeebc0f-c436-407e-8b51-1a2f0edab756\"",
+    "domain": ".linkedin.com",
+    "path": "/",
+    "expires": 1803672203.381634,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "lidc",
+    "value": "\"b=VGST07:s=V:r=V:a=V:p=V:g=3416:u=1:x=1:i=1772136202:t=1772222602:v=2:sig=AQGILmhbcI3yb849Up7sIb-UhH77z2xE\"",
+    "domain": ".linkedin.com",
+    "path": "/",
+    "expires": 1772222602.825125,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "UserMatchHistory",
+    "value": "AQIDjFDOuuidHwAAAZybjIJ6EVvNCCbchGbDWwmX3C3269rNnUuiXrN6A5deUlTAzl4y_1lYUU5NHA",
+    "domain": ".linkedin.com",
+    "path": "/",
+    "expires": 1774728202.892912,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "AnalyticsSyncHistory",
+    "value": "AQKTuDdGQdZI7wAAAZybjIJ6Ed3NC2r1kExz5Pv3zvXiN0UwJI7l2Ff8XIBxnupiZGpWvoAfP2-qKaFV8apncQ",
+    "domain": ".linkedin.com",
+    "path": "/",
+    "expires": 1774728202.892922,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "NAC",
+    "value": "69AfC4hs1xRpB",
+    "domain": ".naver.com",
+    "path": "/",
+    "expires": 1806696202.974939,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "bscookie",
+    "value": "\"v=1&202602262003238507c310-7866-4bdc-8599-c882b62b0e96AQE_H3If0JeeSyVqRrtkdodPA6EFVyBi\"",
+    "domain": ".www.linkedin.com",
+    "path": "/",
+    "expires": 1803672203.114044,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "__cf_bm",
+    "value": "6iCXxDPakVGfBv33Qv6vIedE9fnO1Hgyb3RkTg0CrRM-1772136203-1.0.1.1-IzO_xSgVt1iXVqC5XO8opx_a7echmSTeAxz0qc2Keb4iRDnolwfxNs5Z.ZcKinLd7T8.PH8zsp4AnnRxEL3PiJu0ETieRlrMEsKMB.brD38",
+    "domain": ".linkedin.com",
+    "path": "/",
+    "expires": 1772138003.114078,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "_fbp",
+    "value": "fb.1.1772136203386.843877792649278025",
+    "domain": ".notion.so",
+    "path": "/",
+    "expires": 1779912241,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "IDE",
+    "value": "AHWqTUm8vlkZARyVWQo9dLeFNbxrQKw4lp5Ti1ZS4N0yd4XuWoNpQdh00J4DmEL_",
+    "domain": ".doubleclick.net",
+    "path": "/",
+    "expires": 1806696203.462061,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "NWB",
+    "value": "3d4ab01641a3ca170852cd6471ffd00e.1772136203453",
+    "domain": ".wcs.naver.com",
+    "path": "/",
+    "expires": 1806696203.528954,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "token_v2",
+    "value": "v03%3AeyJhbGciOiJkaXIiLCJraWQiOiJwcm9kdWN0aW9uOnRva2VuLXYzOjIwMjQtMTEtMDciLCJlbmMiOiJBMjU2Q0JDLUhTNTEyIn0..ISHMEovdUM2T73oGrwSdDw.i7RiYWZWQXQM1ZVBiWF-Oh8qP4qcYw1ubXUo_GKho5LuTkCL7iIJh7pFKjdyEwNcOm70emy4Aek_lxx5iF-8FtsDf-AoKz-7-E-kHxqyprQa0AJNcDUY5NOxynEeRdNQMU5aVFKbjq4KbD8---I5O6WbsoZKfpZLHr2UXkZfDbcK0kt99MfgAvWKeA3ik9TiQfnpSJKFS4-_bPJnQhgsY7G3K7S9iOmb67rKPKOt3V_ClTkaz7OuSIZZEovPW24Puoepamk5Hx6NfkI6NXxuWXAofedZvM50ACqegNDtgZB9bwWoGKOIIgsTFBkUhX0I0kXpFVJBHDo_VrgnX-oou1sqbyda7V9zvhvtbyBZhublZc7O9RXmZV71t5CdN2TJ.u0qCR9xaldkldGI8cp_ybKT-YTDy44abMVBG9wGeBNw",
+    "domain": ".www.notion.so",
+    "path": "/",
+    "expires": 1803672240.951342,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "notion_user_id",
+    "value": "437d44d3-dbfc-4a18-b569-bdb837416029",
+    "domain": ".www.notion.so",
+    "path": "/",
+    "expires": 1803672240.951384,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "NEXT_LOCALE",
+    "value": "en-US",
+    "domain": ".www.notion.so",
+    "path": "/",
+    "expires": 1803672241,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "notion_users",
+    "value": "%5B%22437d44d3-dbfc-4a18-b569-bdb837416029%22%5D",
+    "domain": ".www.notion.so",
+    "path": "/",
+    "expires": 1803672240.951464,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "p_sync_session",
+    "value": "%7B%22tokenId%22%3A%22v02%3Async_session%3AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA1jM2fcrVmS4guyjZvC3dOru9h-MytbYGKknbSPCj2F07ufgzyXVIf5oJIvygLdDUjXphhjmvmMbcl8k22toeESvX0ci7hLl5bAVt%22%2C%22userIds%22%3A%5B%22437d44d3-dbfc-4a18-b569-bdb837416029%22%5D%7D",
+    "domain": ".notion.so",
+    "path": "/",
+    "expires": 1803672240.951488,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_cioid",
+    "value": "437d44d3dbfc4a18b569bdb837416029",
+    "domain": ".notion.so",
+    "path": "/",
+    "expires": 1803672241,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_ga_9ZJ8CB186L",
+    "value": "GS2.1.s1772136202$o1$g0$t1772136241$j21$l0$h0",
+    "domain": ".notion.so",
+    "path": "/",
+    "expires": 1806696241.299159,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "io",
+    "value": "CIOZef9lEBRFa8Sn",
+    "domain": "msgstore.www.notion.so",
+    "path": "/",
+    "expires": 1772143441.377699,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "AWSALBAPP-1",
+    "value": "_remove_",
+    "domain": "msgstore.www.notion.so",
+    "path": "/",
+    "expires": 1772741041.883903,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "AWSALBAPP-2",
+    "value": "_remove_",
+    "domain": "msgstore.www.notion.so",
+    "path": "/",
+    "expires": 1772741041.883919,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "AWSALBAPP-3",
+    "value": "_remove_",
+    "domain": "msgstore.www.notion.so",
+    "path": "/",
+    "expires": 1772741041.883931,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "notion_locale",
+    "value": "en-US/legacy",
+    "domain": ".www.notion.so",
+    "path": "/",
+    "expires": 1803672241,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "AWSALBAPP-0",
+    "value": "AAAAAAAAAAD/7tQEsNhukNzopAHlXWQvg//IaAuxBsCXwbg9bMBemIYWjOjgpa2XYJCS67GiwvbLRr6LcKvYg8eWwFzuvu+tF3SCes2xMig8zobdvjfDSsA2+2zsoru1tHgJJ+rYytibTM5o",
+    "domain": "msgstore.www.notion.so",
+    "path": "/",
+    "expires": 1772741041.883863,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "__cf_bm",
+    "value": "9MrOcjUHoF1cnHXLRzHgybPAKCDlJX7_E1f5lRpLvFA-1772136243-1.0.1.1-bpFk7L4QGm3.X1VMk1aANu06_3x5SaYtsKuZ4j7N9I8y5tKvyhboclnkfZUZPb2BY9bbAMbc_JPACO9dBb.02UihdKio8CpPqRRc8BnNzCU",
+    "domain": ".notionusercontent.com",
+    "path": "/",
+    "expires": 1772138043.908205,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "auth_sync_message_accountSwitcher",
+    "value": "%7B%22message%22%3A%7B%22version%22%3A1%2C%22name%22%3A%22accountSwitcher%22%2C%22source%22%3A%22notion%22%2C%22accounts%22%3A%5B%7B%22id%22%3A%22437d44d3-dbfc-4a18-b569-bdb837416029%22%2C%22displayName%22%3A%22William%22%2C%22emailAddress%22%3A%22usagineer%40gmail.com%22%2C%22profilePicture%22%3A%22https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fpublic.notion-static.com%2F5368e84e-126a-48a0-9d82-ca7b73f3e61f%2Fmy-notion-face-portrait.png%22%7D%5D%2C%22persistCookie%22%3Atrue%7D%2C%22origin%22%3A%22https%3A%2F%2Fwww.notion.so%22%2C%22messageID%22%3A%22ed7b12d3-53d9-4ae0-9f62-0ba6c39b4a3f%22%7D",
+    "domain": ".identity.notion.so",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "__cf_bm",
+    "value": "aLazS7oUKvq4PiyWOv94zPqQZDTskDYOow_04dwUQ1I-1772136245-1.0.1.1-rGd.LP9VgCUPYypyT2qwaapbRe_.Jnw7YIqNmr2Se4ASQqlOqETJB24RC32GvGNtT.BXjEPBsPknfpwdvdebOqJ_YPT2IfntT9_KI23u5ls",
+    "domain": ".notion.so",
+    "path": "/",
+    "expires": 1772138045.675736,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "_cfuvid",
+    "value": "W835q6iLEz6APXMteOoiA5kbhH5rXYRZaiJ3TslJsy0-1772136245676-0.0.1.1-604800000",
+    "domain": ".notion.so",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  }
+]

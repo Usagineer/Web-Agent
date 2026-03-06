@@ -1,0 +1,10 @@
+2026-02-26 14:03:20 [INFO] === auth.py notion start  ===
+2026-02-26 14:03:20 [INFO] CMD start: site=notion
+2026-02-26 14:03:21 [INFO] Navigating to https://www.notion.so/login
+2026-02-26 14:03:36 [INFO] Loaded: title=Notion - Log in, url=https://www.notion.so/login
+2026-02-26 14:03:36 [INFO] Detected step: email — Enter email on Notion login page
+2026-02-26 14:03:58 [INFO] After submit URL: https://www.notion.so/login
+2026-02-26 14:03:59 [INFO] State saved: cookies=40, screenshot=/Users/williamkuang/code/personal/session/notion/screenshots/20260226_140359_start.png, url=https://www.notion.so/login
+2026-02-26 14:03:59 [INFO] Auto-filling password step: password
+2026-02-26 14:04:24 [INFO] After password URL: https://www.notion.so/willkonger/Practice-Exam-2a7220884417800eadc2cb6e6cabb057
+2026-02-26 14:04:25 [INFO] State saved: cookies=54, screenshot=/Users/williamkuang/code/personal/session/notion/screenshots/20260226_140425_password.png, url=https://www.notion.so/willkonger/Practice-Exam-2a7220884417800eadc2cb6e6cabb057
